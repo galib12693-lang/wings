@@ -22,11 +22,11 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          api-level: 34
-          build-tools: "34.0.0"
+          accept-android-sdk-licenses: true
 
-      - name: Make gradlew executable and build APK
+      - name: Accept SDK licenses and build APK
         run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
           if [ -f "./gradlew" ]; then
             chmod +x ./gradlew
             ./gradlew assembleDebug --stacktrace
