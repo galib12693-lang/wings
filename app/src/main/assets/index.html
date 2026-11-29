@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RT PRO PANEL</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:22px;background:radial-gradient(circle at top,#371064,#090711 65%);font-family:Arial;color:#fff}
+.card{max-width:440px;margin:auto;background:#100d1c;border:1px solid #4a294f;border-radius:22px;padding:20px;box-shadow:0 0 30px #8b00cc55}
+h1{text-align:center;color:#00f5d4;letter-spacing:2px;font-size:25px;margin:4px}
+.sub{text-align:center;color:#aaa;font-size:10px;margin:8px 0 24px}
+p{font-size:13px;color:#c9c4d3;line-height:1.5}.feature{padding:13px;margin:9px 0;background:#191526;border:1px solid #393248;border-radius:12px;font-size:13px}
+button{width:100%;padding:15px;border:1px solid #ff285c;border-radius:12px;background:linear-gradient(90deg,#9e0038,#ed174f);color:#fff;font-weight:bold;margin-top:12px}
+.secondary{background:#21152b;border-color:#00bca6}.small{font-size:11px;color:#aaa}
+</style></head><body><main class="card">
+<h1>✦ RT PRO PANEL</h1><div class="sub">ANDROID GAMING VISUAL UTILITY</div>
+<div class="feature">◉ Floating RT Bubble — draggable system overlay</div>
+<div class="feature">◎ FOV Circle — adjustable visual practice guide</div>
+<div class="feature">✛ Custom Crosshair — on-screen visual aid</div>
+<div class="feature">⊙ Aim Practice Marker — center reference only</div>
+<div class="feature">FPS / Ping — N/A unless a supported source is available</div>
+<p>This app provides visual practice overlays only. It does not control Free Fire aim, detect player heads, read enemy positions, modify game files, or provide anti-ban bypass.</p>
+<button onclick="startPanel()">START FLOATING PANEL</button>
+<button class="secondary" onclick="stopPanel()">STOP FLOATING PANEL</button>
+<p class="small">After granting “Display over other apps”, return here and tap Start again. Open the floating RT bubble to change overlay settings.</p>
+</main>
+<script>
+function startPanel(){if(window.AndroidPanel)AndroidPanel.startOverlay();else alert('Open this page inside the RT PRO Android app.')}
+function stopPanel(){if(window.AndroidPanel)AndroidPanel.stopOverlay();}
+</script></body></html>
